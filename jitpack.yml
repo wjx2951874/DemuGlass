@@ -1,4 +1,4 @@
 jdk:
   - openjdk17
 install:
-  - ./gradlew :glass:assembleRelease
+  - ./gradlew :glass:publishToMavenLocal
