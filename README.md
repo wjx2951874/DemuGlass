@@ -56,7 +56,7 @@ dependencyResolutionManagement {
 模块 `build.gradle.kts`：
 
 ```kotlin
-implementation("com.github.wjx2951874.DemuGlass:glass:1.0.0")
+implementation("com.github.wjx2951874.DemuGlass:glass:1.0.1")
 ```
 
 宿主需要有 Compose（本库声明的是 `implementation` 依赖，不锁版本、不传 BOM，宿主版本更高时

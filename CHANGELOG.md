@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 — 2026-11-28
+
+修正发布链路。
+
+### 修复
+
+- JitPack 构建成功后报 `No build artifacts found`：补 `maven-publish`，`jitpack.yml` 的 install 改为
+  `./gradlew :glass:publishToMavenLocal`，坐标 `com.github.wjx2951874.DemuGlass:glass:1.0.1`。
+- 着色器光源 uniform 的 z 分量取正，使 `dot(normal, lightDir)` 不再恒为负，边缘高光真正可见。
+
 ## 1.0.0 — 2026-11-28
 
 首个发布版本。

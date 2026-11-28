@@ -7,7 +7,7 @@ plugins {
 
 // JitPack 多模块坐标：com.github.<user>.<repo>:<module>:<tag>
 group = "com.github.wjx2951874.DemuGlass"
-version = "1.0.0"
+version = "1.0.1"
 
 android {
     namespace = "com.demu.glass"
