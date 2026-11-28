@@ -6,7 +6,7 @@ A self-made, refraction-based glass material for Jetpack Compose — AGSL shader
 Compose controls, with a graceful fallback on devices without runtime shaders.
 
 - 协议 **Apache-2.0**，可商用、可闭源接入
-- 发布在 **JitPack**，`com.github.wjx2951874.DemuGlass:glass`
+- 发布在 **JitPack**，`com.github.wjx2951874:DemuGlass`
 - 纯自研代码与着色器，**不引用任何第三方玻璃库**
 - API 33+ 走真实折射；API 26–32 自动走仿玻璃兜底，不崩不白屏
 
@@ -56,7 +56,7 @@ dependencyResolutionManagement {
 模块 `build.gradle.kts`：
 
 ```kotlin
-implementation("com.github.wjx2951874.DemuGlass:glass:1.0.1")
+implementation("com.github.wjx2951874:DemuGlass:1.0.1")
 ```
 
 宿主需要有 Compose（本库声明的是 `implementation` 依赖，不锁版本、不传 BOM，宿主版本更高时
